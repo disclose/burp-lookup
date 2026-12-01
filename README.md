@@ -65,7 +65,7 @@ The jar is written to `build/libs/burp-lookup-1.1.0.jar`. CI builds and publishe
 1. Download `burp-lookup-1.1.0.jar` from the [latest release](https://github.com/disclose/burp-lookup/releases/latest) (or build it above).
 2. In Burp: **Extensions → Installed → Add**.
 3. Extension type: **Java**.
-4. Select `build/libs/burp-lookup-1.1.0.jar`.
+4. Select the `burp-lookup-1.1.0.jar` you downloaded (or `build/libs/burp-lookup-1.1.0.jar` if you built it).
 5. A **Disclosure Lookup** tab appears. You're ready.
 
 ## Usage
