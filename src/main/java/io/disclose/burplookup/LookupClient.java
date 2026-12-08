@@ -33,7 +33,7 @@ public class LookupClient {
     // advertised delay, capped so the UI never waits unreasonably.
     private static final long BUSY_RETRY_MAX_WAIT_SECONDS = 15;
     private static final long CACHE_TTL_MILLIS = 5 * 60 * 1000L; // 5 minutes
-    private static final String CLIENT_ID = "burp-lookup/1.1.1";
+    private static final String CLIENT_ID = "burp-lookup/1.1.2";
 
     private final HttpClient httpClient;
     private final Gson gson;

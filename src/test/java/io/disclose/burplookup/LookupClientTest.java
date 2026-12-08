@@ -87,8 +87,8 @@ class LookupClientTest {
     @Test
     void identifiesExactClientAndSendsNoAuthorization() throws Exception {
         new LookupClient(endpoint).lookup("cloudflare.com");
-        assertEquals("burp-lookup/1.1.1 (+https://github.com/disclose/burp-lookup)", lastUserAgent.get());
-        assertEquals("burp-lookup/1.1.1", lastClient.get());
+        assertEquals("burp-lookup/1.1.2 (+https://github.com/disclose/burp-lookup)", lastUserAgent.get());
+        assertEquals("burp-lookup/1.1.2", lastClient.get());
         assertEquals(null, lastAuthorization.get());
     }
 
